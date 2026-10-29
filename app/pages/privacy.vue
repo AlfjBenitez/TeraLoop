@@ -1,0 +1,19 @@
+<script setup lang="ts">
+useSeoMeta({
+  title: "Privacy Notice — TerraLoop",
+  description: "TerraLoop's draft privacy notice explaining the project brief tool and Stripe payment handoff.",
+})
+
+</script>
+
+<template>
+<main id="main"><section class="page-hero"><div class="container page-hero-inner"><div class="bread"><NuxtLink to="/">Home</NuxtLink><span>/</span><span>Privacy</span></div><span class="eyebrow light">Respecting your information</span><h1>Privacy is part<br>of <em>good practice.</em></h1><p>What this website currently does with information, and what must be finalized before a full commercial launch.</p></div></section>
+<div class="container legal-layout"><aside class="legal-sidebar"><span class="eyebrow dark">On this page</span><h2>Privacy notice.</h2><a href="#brief">Project brief</a><a href="#stripe">Stripe payments</a><a href="#external">External resources</a><a href="#future">Future changes</a><a href="#privacycontact">Your questions</a></aside>
+<article class="legal-content"><div class="draft-banner"><strong>Draft privacy notice.</strong> Before launch, identify TerraLoop's legal data controller, jurisdiction, contact details, lawful bases, retention periods, recipients, and rights-handling process. Review hosting analytics and any additional services that are later connected.</div><div class="legal-meta"><span>TerraLoop</span><span>Draft for review</span><span>29 October 2026</span></div>
+<h2 id="brief">01. Project brief tool</h2><p>The current project brief builder runs in the visitor's browser. It validates the entered fields and lets the visitor copy or download the resulting text. It does not submit those fields to TerraLoop or store them in a TerraLoop database.</p><p>If you separately send a downloaded brief by email or another channel, that channel's handling of information will also apply.</p>
+<h2 id="stripe">02. Stripe-hosted checkout</h2><p>When a Stripe Payment Link is configured and selected, visitors leave TerraLoop for a Stripe-hosted payment page. Payment card information is collected in that hosted checkout, not in TerraLoop's form. Stripe's own privacy information applies to its processing.</p><p>TerraLoop's business team may use payment information made available through its Stripe account for reconciliation, customer support, and fulfillment, once a real commercial process is established.</p>
+<h2 id="external">03. Fonts, photography, and hosting</h2><p>This website currently loads typography from Google Fonts and some imagery from Unsplash. Requests for those resources, and normal website hosting, may involve technical information such as IP addresses. Their processing practices should be reviewed as part of the final privacy assessment.</p>
+<h2 id="future">04. Future contact and payment integrations</h2><p>If TerraLoop later enables a direct enquiry form, customer accounts, analytics, a mailing list, or server-side Stripe sessions, this notice must be updated to describe the actual data collected, purposes, sharing, retention, security controls, and user rights.</p>
+<h2 id="privacycontact">05. Privacy questions</h2><p>Privacy questions should be sent to TerraLoop's verified privacy contact once established. This draft deliberately does not invent an email address or legal identity.</p><p><strong>Before launch:</strong> Add the privacy contact, company information, processing details, retention periods, cross-border transfer disclosures where needed, and the rights available under the applicable law.</p>
+<div class="legal-bottom"><strong>Keep the experience clear.</strong><p>We'll keep refining this notice as real customer-facing systems are connected.</p><NuxtLink class="button button-dark" to="/contact">Visit the project brief <span class="arr" aria-hidden="true">↗</span></NuxtLink></div></article></div></main>
+</template>
